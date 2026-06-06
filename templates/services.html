@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% block title %}Our Services{% endblock title %}
+{% block body %}
+
+<!-- Header Section -->
+<div class="container my-5 text-center">
+    <span class="text-primary text-uppercase fw-bold" style="letter-spacing: 2px; font-size: 0.9rem;">What We Do</span>
+    <h2 class="mt-2 mb-3 display-5" style="color: var(--dark);">Experience ICE SCREAMMM</h2>
+    <div class="mx-auto" style="width: 60px; height: 3px; background-color: var(--primary); border-radius: 3px;"></div>
+    <p class="mt-3 text-muted mx-auto" style="max-width: 600px;">We don't just sell ice cream; we craft memorable, sweet experiences. Find out how we can make your next event or month special.</p>
+</div>
+
+<!-- Services Details Sections -->
+<div class="container mb-5">
+    
+    <!-- Service 1: Catering -->
+    <div id="catering" class="row align-items-center g-5 py-5 border-bottom">
+        <div class="col-lg-6">
+            <span class="text-primary fw-bold text-uppercase" style="font-size: 0.85rem; letter-spacing: 1px;">Event Highlight</span>
+            <h3 class="mt-2 mb-4" style="font-size: 2.2rem; color: var(--dark);">Event Ice Cream Catering</h3>
+            <p class="text-muted" style="font-size: 1.05rem;">Make your wedding, corporate gather, or birthday party unforgettable with our premium live-scooping service! Ice Cream for Every Celebration.</p>
+            <ul class="list-unstyled text-muted mt-3" style="font-size: 1rem;">
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Choose up to 6 custom flavors from our menu</li>
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Standard and waffle cone service included</li>
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Optional full-scale custom sundae bar with premium sauces</li>
+            </ul>
+            <a href="{% url 'contact' %}?service=catering" class="btn btn-premium mt-4">Book Catering</a>
+        </div>
+        <div class="col-lg-6">
+            <div class="card-img-wrapper" style="border-radius: 24px; box-shadow: var(--shadow-premium); height: 350px;">
+                <img src="https://images.lacucinaitaliana.it/wp-content/uploads/2016/07/gelato-in-lombardia.jpg" alt="Event Ice Cream Catering
+                " style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Service 2: Ice Cream Truck -->
+    <div id="truck" class="row align-items-center g-5 py-5 border-bottom flex-lg-row-reverse">
+        <div class="col-lg-6">
+            <span class="text-primary fw-bold text-uppercase" style="font-size: 0.85rem; letter-spacing: 1px;">Classic Experience</span>
+            <h3 class="mt-2 mb-4" style="font-size: 2.2rem; color: var(--dark);">Vintage Ice Cream Truck Rental</h3>
+            <p class="text-muted" style="font-size: 1.05rem;">Hire our beautifully restored, retro ice cream truck for outdoor events, neighborhood block parties, or employee appreciation days. It plays sweet nostalgic melodies and serves up our full line of cones, softies, and specialty sundae cups.</p>
+            <ul class="list-unstyled text-muted mt-3" style="font-size: 1rem;">
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Fully mobile setup with onboard power</li>
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Retro photo-ops for all your guests</li>
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Flexible packages customized by guest count</li>
+            </ul>
+            <a href="{% url 'contact' %}?service=truck" class="btn btn-premium mt-4">Rent the Truck</a>
+        </div>
+        <div class="col-lg-6">
+            <div class="card-img-wrapper" style="border-radius: 24px; box-shadow: var(--shadow-premium); height: 350px;">
+                <img src="https://static.vecteezy.com/system/resources/previews/027/614/556/non_2x/view-of-delicious-ice-cream-free-photo.jpg" alt="Vintage Ice Cream Truck" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Service 3: Flavors Subscription -->
+    <div id="subscription" class="row align-items-center g-5 py-5">
+        <div class="col-lg-6">
+            <span class="text-primary fw-bold text-uppercase" style="font-size: 0.85rem; letter-spacing: 1px;">Monthly Treats</span>
+            <h3 class="mt-2 mb-4" style="font-size: 2.2rem; color: var(--dark);">Club Subscription</h3>
+            <p class="text-muted" style="font-size: 1.05rem;">Never run out of dessert again! Join the Pint Club and receive 4 fresh pints of artisanal ice cream delivered straight to your door every month. You'll get 2 classic favorites plus 2 surprise micro-batch seasonal flavors before they go on sale in our shops.</p>
+            <ul class="list-unstyled text-muted mt-3" style="font-size: 1rem;">
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Temperature-controlled dry-ice delivery box</li>
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Exclusive early access to experimental recipes</li>
+                <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> Pause, skip, or cancel at any time</li>
+            </ul>
+            <a href="{% url 'contact' %}?service=subscription" class="btn btn-premium mt-4">Join Pint Club</a>
+        </div>
+        <div class="col-lg-6">
+            <div class="card-img-wrapper" style="border-radius: 24px; box-shadow: var(--shadow-premium); height: 350px;">
+                <img src="https://insanelygoodrecipes.com/wp-content/uploads/2022/07/Assorted-Gelato-Ice-Cream-with-Berries-Chocolate-and-Pistachio.jpg" alt="Pint Club Subscription" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock body %}

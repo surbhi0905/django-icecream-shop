@@ -1,0 +1,115 @@
+{% extends 'base.html' %}
+{% block title %}Contact Us{% endblock title %}
+{% block body %}
+
+<div class="container my-5">
+    <!-- Header Banner -->
+    <div class="text-center mb-5">
+        <span class="text-primary text-uppercase fw-bold" style="letter-spacing: 2px; font-size: 0.9rem;">Get in Touch</span>
+        <h2 class="mt-2 mb-3 display-5" style="color: var(--dark);">We'd Love to Hear From You</h2>
+        <div class="mx-auto" style="width: 60px; height: 3px; background-color: var(--primary); border-radius: 3px;"></div>
+        <p class="mt-3 text-muted mx-auto" style="max-width: 650px;">Whether you have a question about flavors, want to book catering, or just want to tell us how much you loved your scoop, drop us a line below!</p>
+    </div>
+
+    <!-- 2-Column Grid -->
+    <div class="row g-5">
+        
+        <!-- Column 1: Info Card -->
+        <div class="col-lg-5">
+            <div class="contact-info-card">
+                <h3>Scoop Shop Details</h3>
+                <p>Feel free to visit us during opening hours or reach out directly via phone or email. We are here to help!</p>
+                
+                <ul class="contact-info-list">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <strong>Main Flagship Shop</strong><br>
+                            123 Sweet Tooth Lane, Dessert Valley
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <strong>Phone Number</strong><br>
+                            +1 (555) 726-6777
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <strong>Email Address</strong><br>
+                            hello@icescreammm.com
+                        </div>
+                    </li>
+                </ul>
+                
+                <div class="mt-5 pt-3 border-top border-secondary">
+                    <h5 class="text-white mb-3" style="font-size: 1.15rem;">Connect With Us</h5>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle me-2" style="width: 36px; height: 36px; padding: 6px 0;"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle me-2" style="width: 36px; height: 36px; padding: 6px 0;"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" style="width: 36px; height: 36px; padding: 6px 0;"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Column 2: Form -->
+        <div class="col-lg-7">
+            <div class="bg-white p-4 p-md-5 rounded-4 border" style="box-shadow: var(--shadow-premium);">
+                <h3 class="mb-4" style="color: var(--dark); font-size: 1.8rem;">Send a Message</h3>
+                
+                <form method="POST" action="/contact">
+                    {% csrf_token %}
+                    
+                    <div class="row">
+                        <div class="col-md-6 form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" class="form-control form-control-premium" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="col-md-6 form-group">
+                            <label for="phone">Contact Number</label>
+                            <input type="tel" class="form-control form-control-premium" id="phone" name="phone" placeholder="Enter phone number" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" class="form-control form-control-premium" id="email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="desc">How can we help you?</label>
+                        <textarea class="form-control form-control-premium" id="desc" name="desc" rows="4" placeholder="Tell us about your event, question, or feedback..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-premium w-100 py-3 mt-3 shadow-sm" style="font-size: 1.1rem;">Submit Form</button>
+                </form>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<!-- JavaScript to handle service pre-fills -->
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const service = urlParams.get('service');
+        if (service) {
+            const descField = document.getElementById('desc');
+            if (descField) {
+                if (service === 'catering') {
+                    descField.value = "Hi! I would like to inquire about booking ICE SCREAMMM catering for my upcoming event. Please send me packages and pricing details.";
+                } else if (service === 'truck') {
+                    descField.value = "Hello! I am interested in renting the vintage ice cream truck for an outdoor event. Let's discuss availability and rates.";
+                } else if (service === 'subscription') {
+                    descField.value = "Hi there! I have a question about joining the Pint Club monthly subscription. Please provide more details on flavor delivery cycles.";
+                }
+            }
+        }
+    });
+</script>
+
+{% endblock body %}

@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% block title %}About Us{% endblock title %}
+{% block body %}
+
+<!-- Header Section -->
+<div class="container my-5 text-center">
+    <span class="text-primary text-uppercase fw-bold" style="letter-spacing: 2px; font-size: 0.9rem;">Crafted with Love</span>
+    <h2 class="mt-2 mb-3 display-5" style="color: var(--dark);">The Story Behind the Scoops</h2>
+    <div class="mx-auto" style="width: 60px; height: 3px; background-color: var(--primary); border-radius: 3px;"></div>
+</div>
+
+<!-- Story Grid Section -->
+<div class="container my-5">
+    <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+            <h3 class="mb-4" style="color: var(--dark); font-size: 2.2rem;">Our Journey to Sweet Perfection</h3>
+            <p class="text-muted" style="font-size: 1.1rem; line-height: 1.8;">
+                It all started in 2018 in a small, cozy kitchen with a single vintage ice cream churn and a passion for redefining dessert. Our goal was simple: to create ice cream that brings pure joy, using only real, wholesome ingredients.
+            </p>
+            <p class="text-muted" style="font-size: 1.1rem; line-height: 1.8;">
+                We refused to use artificial preservatives, stabilizers, or synthetic colorings. Instead, we partnered with local, family-owned dairy farms that raise grass-fed cows, and sourced our fresh fruits directly from local organic orchards.
+            </p>
+            <p class="text-muted" style="font-size: 1.1rem; line-height: 1.8;">
+                Today, ICE SCREAMMM is a beloved community gathering spot. While we've grown, our small-batch churning philosophy remains exactly the same. Every flavor tells a story of craftsmanship and sweet dedication.
+            </p>
+        </div>
+        <div class="col-lg-6">
+            <div class="about-image-wrapper">
+                <img src="https://icecreamhater.com/wp-content/uploads/2024/08/affordable_delicious_ice_creams.jpg" alt="Artisanal Ice Cream Display" class="img-fluid w-100" style="border-radius: 24px; min-height: 400px; object-fit: cover;">
+                <div class="about-badge">
+                    <h4 class="mb-1 text-primary" style="font-size: 2.2rem; font-weight: 800;">100%</h4>
+                    <p class="mb-0 fw-semibold text-dark" style="font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px;">Natural Ingredients</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Core Values Section -->
+<div class="container my-5 pt-4">
+    <div class="row g-4">
+        <!-- Feature 1 -->
+        <div class="col-md-4">
+            <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                    <i class="fa-solid fa-cow"></i>
+                </div>
+                <h4 class="mb-3">Local Dairy</h4>
+                <p class="text-muted mb-0">We source 100% of our cream and milk from local, pasture-raised cows. No growth hormones, just pure natural richness.</p>
+            </div>
+        </div>
+        <!-- Feature 2 -->
+        <div class="col-md-4">
+            <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h4 class="mb-3">Artisanal Process</h4>
+                <p class="text-muted mb-0">Every single batch is slow-churned by our expert scoopologists. This guarantees the creamiest texture and perfect flavor distribution.</p>
+            </div>
+        </div>
+        <!-- Feature 3 -->
+        <div class="col-md-4">
+            <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <h4 class="mb-3">Eco-Friendly</h4>
+                <p class="text-muted mb-0">From biodegradable cups and spoons to zero-waste kitchen practices, we are dedicated to keeping our planet green and beautiful.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock body %}
